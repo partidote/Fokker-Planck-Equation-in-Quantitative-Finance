@@ -1,0 +1,3 @@
+# Project Summary
+
+This project uses the Fokker--Planck equation to model the probability distribution of future stock prices and apply it to European call option pricing. The paper derives the equation from geometric Brownian motion and explains how the resulting density can be used to compute expected option payoffs. The code implements this idea using real market data: it downloads stock prices, estimates volatility, numerically solves the risk-neutral Fokker--Planck equation, calculates a theoretical call price, compares it with market option data, and visualizes the density evolution, payoff, and payoff-weighted density.
